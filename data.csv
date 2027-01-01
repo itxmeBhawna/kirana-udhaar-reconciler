@@ -1,0 +1,23 @@
+entry_id,customer_id,customer_name,phone,date,amount_rs,paid_rs,items_note
+U01,C01,Customer_01,,2026-12-20,20,0,Amul cake x2 (Rs 10 each)
+U02,C02,Customer_02,,2026-12-21,30,0,Britannia cake x1
+U03,C03,Customer_03,,2026-12-22,180,100,Atta (standard pack)
+U04,C04,Customer_04,,2026-12-22,120,0,Dhoopbatti x1 pack
+U05,C01,Customer_01,,2026-12-23,90,0,Britannia bread x3 (Rs 30 each)
+U06,C05,Customer_05,,2026-12-24,25,0,Clinic Plus shampoo pouches (~25)
+U07,C06,Customer_06,,2026-12-24,20,20,Kali mirch / pepper masala x2 (paid)
+U08,C07,Customer_07,,2026-12-25,20,0,Vim soap x2 (Rs 10 each)
+U09,C02,Customer_02,,2026-12-25,30,0,Mom's Magic biscuit x1
+U10,C08,Customer_08,,2026-12-26,60,30,Colgate brush x3 (Rs 20 each)
+U11,C09,Customer_09,,2026-12-26,20,0,Pao x2 packs (Rs 10 each)
+U12,C10,Customer_10,,2026-12-27,20,0,Kurkure x1 pack
+U13,C03,Customer_03,,2026-12-28,56,0,Cow milk 500ml x2 (1 kg)
+U14,C11,Customer_11,,2026-12-28,170,0,Cigarette x1 full pack (standard price)
+U15,C12,Customer_12,,2026-12-29,45,0,Sanitary pad x1 pack
+U16,C05,Customer_05,,2026-12-29,28,0,Sugar 500g 
+U17,C07,Customer_07,,2026-12-30,40,0,Tata Salt 1kg 
+U18,C08,Customer_08,,2026-12-30,14,0,Maggi noodle x1 
+U19,C09,Customer_09,,2026-12-31,10,10,Parle-G biscuit x1 (paid)
+U20,C10,Customer_10,,2027-01-01,50,0,Tea leaf small pack 
+U21,C13,Customer_13,,2026-12-29,-50,0,Bad row test: negative amount
+U22,C14,Customer_14,,2027-01-10,40,0,Bad row test: future date
